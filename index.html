@@ -1092,22 +1092,27 @@
   @media print{ .cert-modal{display:none !important} }
 
   footer{margin-top:84px;border-top:1px solid var(--line);padding:22px 0 34px}
-  .foot-in{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:var(--faint)}
+  .foot-in{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:var(--faint);border-top:1px solid var(--line);padding-top:20px;margin-top:4px}
   .foot-in .spacer{flex:1}
   .foot-tech{font-size:12.5px}
   .foot-in a{color:var(--muted);text-decoration:none;font-weight:500}
   .foot-in a:hover{color:var(--accent-soft)}
+  @media (max-width:640px){
+    .foot-in{justify-content:center;text-align:center;gap:10px 16px}
+    .foot-in .spacer{display:none}
+    .foot-in > a{order:1}
+    .foot-in > button{order:2}
+    .foot-in > span:not(.spacer){order:3}
+    .foot-in > span:not(.spacer):first-of-type{flex-basis:100%}
+  }
   .to-top{font-family:var(--font-mono);font-weight:500;font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:6px 11px;background:var(--bg);color:var(--muted);cursor:pointer}
   .to-top:hover{color:var(--text);border-color:var(--line-strong)}
-  .foot-main{padding:10px 0 26px}
+  .foot-main{padding:10px 0 20px}
   .foot-h{font-family:var(--font-mono);font-size:13px;font-weight:600;letter-spacing:.28em;color:var(--text);margin:0 0 22px}
   .foot-social{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
   .foot-social a{width:62px;height:62px;border:1px solid var(--line-strong);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;transition:color .2s,border-color .2s}
   .foot-social a:hover{color:var(--text);border-color:var(--accent-soft)}
   .foot-social svg{width:26px;height:26px;fill:currentColor}
-  .foot-mail{color:var(--muted);text-decoration:none;font-size:19px;font-weight:500}
-  .foot-mail:hover{color:var(--accent-soft)}
-  @media (max-width:560px){ .foot-mail{font-size:16px} }
 
   /* ================= command palette ================= */
   .palette{
@@ -2115,7 +2120,6 @@
         <a href="#terminal" aria-label="Terminal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.7 6.3 3.4 12l5.3 5.7-1.4 1.3L.7 12l6.6-7 1.4 1.3zm6.6 0 1.4-1.3 6.6 7-6.6 7-1.4-1.3L20.6 12l-5.3-5.7zM13.9 3.6l1.9.5-4.7 16.3-1.9-.5 4.7-16.3z"/></svg></a>
         <a href="mailto:asmitsr.official@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.1.4L12 12.2l7.9-6.3H4.1zM20 7.6l-7.4 5.9a1 1 0 0 1-1.2 0L4 7.6V18a.5.5 0 0 0 .5.5h15a.5.5 0 0 0 .5-.5V7.6z"/></svg></a>
       </div>
-      <a class="foot-mail" href="mailto:asmitsr.official@gmail.com">asmitsr.official@gmail.com</a>
     </div>
     <div class="wrap foot-in">
       <span>© 2026 Asmit Sarkar</span>
@@ -2125,7 +2129,6 @@
       <a href="#terminal">Terminal</a>
       <a href="#faq">FAQ</a>
       <a href="#privacy">Privacy</a>
-      <a href="certificates.html" id="foot-certs">Certificates</a>
       <button class="to-top" type="button" id="replay-build">↻ Replay build</button>
       <button class="to-top" type="button" id="to-top">↑ back to top</button>
     </div>
