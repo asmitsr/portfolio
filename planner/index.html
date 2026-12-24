@@ -1,0 +1,172 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>2027 Life Planner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,"Hind Siliguri",sans-serif;background:linear-gradient(160deg,#fff,#fdf3f5 55%,#f7e3e8);color:#2b0a12;min-height:100vh;padding:14px 14px 92px;line-height:1.55}
+:lang(bn),.bn{font-family:"Hind Siliguri",Inter,sans-serif;letter-spacing:0}
+.wrap{max-width:760px;margin:auto}header{display:flex;justify-content:space-between;align-items:center;margin:4px 2px 12px}
+h1{font-size:21px;line-height:1.5}h1 b{color:#7a1226}.sub{font-size:13px;color:#8a5a64}
+.toggle{background:rgba(255,255,255,.65);backdrop-filter:blur(14px);border:1px solid rgba(122,18,38,.15);border-radius:999px;padding:3px;display:flex}
+.toggle button{border:0;background:transparent;padding:6px 14px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;color:#7a1226}
+.toggle button.on{background:#7a1226;color:#fff;box-shadow:0 6px 16px rgba(122,18,38,.35)}
+.card{background:rgba(255,255,255,.62);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.9);box-shadow:0 14px 34px rgba(122,18,38,.12);border-radius:22px;padding:16px;margin-bottom:12px;animation:up .5s ease both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+.hero{color:#fff;border:0;overflow:hidden;position:relative;background:linear-gradient(135deg,#4a0a18,#7a1226 55%,#a51c3a);transition:background 1s}
+.hero .greet{font-size:14px;opacity:.9}.clock{font-size:38px;font-weight:800;line-height:1.35;font-variant-numeric:tabular-nums}
+.hero .meta{font-size:13px;opacity:.92;line-height:1.7}.temp{font-size:30px;font-weight:800}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:8px;text-align:center;font-size:11px;line-height:1.6}
+.stat b{display:block;font-size:16px}
+button.act{background:linear-gradient(135deg,#7a1226,#a51c3a);color:#fff;border:0;border-radius:14px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(122,18,38,.3);line-height:1.5}
+button.ghost{background:rgba(122,18,38,.07);color:#7a1226;border:1px solid rgba(122,18,38,.18);border-radius:14px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;line-height:1.5}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid rgba(122,18,38,.18);border-radius:14px;background:rgba(255,255,255,.8);font:inherit;line-height:1.55;color:#2b0a12}
+h2{font-size:16px;margin-bottom:10px;line-height:1.6}h2 span{color:#7a1226}
+.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid rgba(122,18,38,.08);line-height:1.6}
+.item:last-child{border:0}.done{text-decoration:line-through;opacity:.5}.del{background:none;border:0;color:#a51c3a;font-size:17px;cursor:pointer}
+.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{border:1px solid rgba(122,18,38,.2);background:#fff;border-radius:999px;padding:7px 13px;font:inherit;cursor:pointer;line-height:1.55}
+.chip.on{background:#7a1226;color:#fff}
+.glasses{display:flex;gap:6px}.glass{flex:1;height:44px;border:2px solid rgba(122,18,38,.3);border-radius:6px 6px 12px 12px;cursor:pointer;position:relative;overflow:hidden;background:#fff}
+.glass i{position:absolute;bottom:0;left:0;right:0;height:0;background:linear-gradient(#e88aa0,#a51c3a);transition:height .4s}.glass.full i{height:82%}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}.cal div{padding:9px 0;border-radius:11px;background:rgba(255,255,255,.7);font-variant-numeric:tabular-nums;line-height:1.5}
+.cal .hd{background:transparent;font-weight:700;color:#7a1226;font-size:12px}.cal .today{background:#7a1226;color:#fff;font-weight:800}.cal .blank{background:transparent}
+.bar{height:9px;background:rgba(122,18,38,.1);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#7a1226,#d64560);border-radius:99px;transition:width .5s}
+nav{position:fixed;left:12px;right:12px;bottom:12px;max-width:760px;margin:auto;background:rgba(255,255,255,.72);backdrop-filter:blur(20px);border:1px solid rgba(122,18,38,.14);box-shadow:0 16px 40px rgba(122,18,38,.18);border-radius:22px;display:flex;padding:6px;z-index:9}
+nav button{flex:1;border:0;background:transparent;font:inherit;font-size:12px;font-weight:600;color:#8a5a64;padding:8px 2px;border-radius:16px;cursor:pointer;line-height:1.6}
+nav button.on{background:linear-gradient(135deg,#7a1226,#a51c3a);color:#fff}nav button span{display:block;font-size:18px;line-height:1.4}
+.tab{display:none}.tab.on{display:block}.muted{color:#8a5a64;font-size:13px;line-height:1.7}.big{font-size:24px;font-weight:800;color:#7a1226}
+.garden{height:120px;border-radius:18px;position:relative;overflow:hidden;margin-bottom:10px;transition:background 1s}
+.plant{position:absolute;bottom:14px;text-align:center;font-size:22px;transition:.5s}.plant small{display:block;font-size:11px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5);line-height:1.6}
+@media(max-width:480px){.clock{font-size:32px}.stats{grid-template-columns:repeat(2,1fr)}body{padding:10px 10px 92px}}
+</style></head><body><div class="wrap">
+<header><div><h1><b>২০২৭</b> <span data-bn="জীবন পরিকল্পনা" data-en="Life Planner">জীবন পরিকল্পনা</span></h1><div class="sub bn" data-bn="প্রতিদিনের ছোট পদক্ষেপ, বড় বছর" data-en="Small steps every day, a big year">প্রতিদিনের ছোট পদক্ষেপ, বড় বছর</div></div>
+<div class="toggle"><button id="langBn" class="on">বাংলা</button><button id="langEn">EN</button></div></header>
+
+<section class="tab on" id="tab-today">
+<div class="card hero" id="hero"><div class="greet bn" id="greet">শুভ দিন</div><div class="clock" id="clock">--:--</div>
+<div class="row"><div class="meta bn" id="place">লোকেশন দিলে আবহাওয়া নিজে আসবে</div><div style="text-align:right"><div class="temp" id="temp">--°</div><div class="meta bn" id="cond"></div></div></div>
+<div class="stats"><div class="stat bn"><b id="stFeel">--</b>অনুভূতি</div><div class="stat bn"><b id="stHum">--</b>আর্দ্রতা</div><div class="stat bn"><b id="stWind">--</b>বাতাস</div><div class="stat bn"><b id="stSun">--</b>সূর্যোদয়–সূর্যাস্ত</div></div>
+<div style="margin-top:12px" class="row"><button class="act bn" id="locBtn" style="background:#fff;color:#7a1226">📍 আমার লোকেশন দাও</button><input id="city" placeholder="শহরের নাম লিখো…" style="flex:1.4"></div>
+<div class="meta bn" id="forecast" style="margin-top:8px"></div></div>
+
+<div class="card"><h2 class="bn">💧 <span>পানি</span> <span class="muted" id="waterN"></span></h2><div class="glasses" id="glasses"></div></div>
+<div class="card"><h2 class="bn">🌙 <span>ঘুম ও মুড</span></h2><div class="row"><button class="ghost" id="sleepMinus">− ০.৫</button><div style="text-align:center"><div class="big" id="sleepVal">৭.৫</div><div class="muted bn">ঘণ্টা ঘুম</div></div><button class="ghost" id="sleepPlus">+ ০.৫</button></div>
+<div class="chips" id="moods" style="margin-top:12px"></div></div>
+<div class="card"><h2 class="bn">✅ <span>আজকের কাজ</span></h2><div class="row"><input id="taskIn" placeholder="নতুন কাজ লিখো…"><button class="act bn" id="taskAdd" style="flex:.45">যোগ করো</button></div><div id="tasks"></div></div>
+<div class="card"><h2 class="bn">🎯 <span>দিনের ফোকাস</span></h2><input id="focus" placeholder="আজ সবচেয়ে গুরুত্বপূর্ণ একটা কাজ…"></div>
+</section>
+
+<section class="tab" id="tab-plan"><div class="card"><h2 class="bn">📅 <span id="calTitle">ক্যালেন্ডার</span></h2>
+<div class="row" style="margin-bottom:10px"><button class="ghost" id="calPrev">‹</button><select id="calMonth"></select><button class="ghost" id="calNext">›</button></div><div class="cal" id="cal"></div></div>
+<div class="card"><h2 class="bn">🗓️ <span>২০২৭ এক নজরে</span></h2><div id="yearGrid" class="cal" style="grid-template-columns:repeat(3,1fr)"></div></div></section>
+
+<section class="tab" id="tab-garden"><div class="card"><h2 class="bn">🌱 <span>অভ্যাসের বাগান</span></h2><div class="garden" id="garden"></div>
+<div class="row"><input id="habitIn" placeholder="নতুন অভ্যাসের নাম…"><button class="act bn" id="habitAdd" style="flex:.5">বীজ বোনো</button></div>
+<div class="chips" id="habitChips" style="margin-top:10px"></div><div id="habits"></div></div></section>
+
+<section class="tab" id="tab-money"><div class="card"><h2 class="bn">💰 <span>আয়–খরচ</span></h2>
+<div class="row"><div><div class="muted bn">আয়</div><div class="big" id="mIn">৳০</div></div><div><div class="muted bn">খরচ</div><div class="big" id="mOut">৳০</div></div><div><div class="muted bn">ব্যালান্স</div><div class="big" id="mBal">৳০</div></div></div>
+<div class="bar" style="margin:10px 0"><i id="mBar" style="width:0%"></i></div>
+<div class="row"><input id="mName" placeholder="কীসের জন্য…"><input id="mAmt" type="number" placeholder="টাকা" style="flex:.6"></div>
+<div class="row" style="margin-top:8px"><button class="act bn" id="mAddIn">+ আয়</button><button class="ghost bn" id="mAddOut">− খরচ</button></div><div id="moneyList"></div></div></section>
+
+<section class="tab" id="tab-reflect"><div class="card"><h2 class="bn">🏆 <span>লক্ষ্য</span></h2>
+<div class="row"><input id="goalIn" placeholder="নতুন লক্ষ্য লিখো…"><button class="act bn" id="goalAdd" style="flex:.45">যোগ করো</button></div><div id="goals"></div></div>
+<div class="card"><h2 class="bn">📖 <span>দিনলিপি ও কৃতজ্ঞতা</span></h2><textarea id="journal" rows="4" placeholder="আজ কী শিখলে, কীসের জন্য কৃতজ্ঞ…"></textarea></div>
+<div class="card"><h2 class="bn">📝 <span>নোট</span></h2><div class="row"><input id="noteIn" placeholder="নোট লিখো…"><button class="act bn" id="noteAdd" style="flex:.45">রাখো</button></div><div id="notes"></div></div></section>
+</div>
+<nav id="nav"></nav>
+<script>
+const $=id=>document.getElementById(id),BN='০১২৩৪৫৬৭৮৯';
+let S=JSON.parse(localStorage.getItem('lp2027')||'{}');
+S=Object.assign({lang:'bn',water:0,sleep:7.5,mood:'',tasks:[],focus:'',habits:[],money:[],goals:[],notes:[],journal:'',loc:null},S);
+const save=()=>localStorage.setItem('lp2027',JSON.stringify(S));
+const num=n=>S.lang==='bn'?String(n).replace(/\d/g,d=>BN[d]):String(n);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TABS=[['today','☀️','আজ','Today'],['plan','📅','প্ল্যান','Plan'],['garden','🌱','বাগান','Garden'],['money','💰','টাকা','Money'],['reflect','📝','ভাবনা','Reflect']];
+function renderNav(){$('nav').innerHTML=TABS.map(t=>`<button data-tab="${t[0]}" class="${t[0]==='today'?'on':''}"><span>${t[1]}</span>${S.lang==='bn'?t[2]:t[3]}</button>`).join('');
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.id==='tab-'+b.dataset.tab));window.scrollTo({top:0,behavior:'smooth'})})}
+function setLang(l){S.lang=l;save();$('langBn').classList.toggle('on',l==='bn');$('langEn').classList.toggle('on',l==='en');
+document.querySelectorAll('[data-bn]').forEach(e=>e.textContent=l==='bn'?e.dataset.bn:e.dataset.en);renderNav();renderAll();tick()}
+$('langBn').onclick=()=>setLang('bn');$('langEn').onclick=()=>setLang('en');
+let sun={rise:6.5,set:17.5};
+function sky(){const d=new Date(),h=d.getHours()+d.getMinutes()/60;let g,label;
+if(h<sun.rise-.7||h>sun.set+.7){g='linear-gradient(135deg,#1a0510,#4a0a18 60%,#7a1226)';label=S.lang==='bn'?'শুভ রাত্রি':'Good night'}
+else if(h<sun.rise+1){g='linear-gradient(135deg,#7a1226,#c24a3a 60%,#e8935a)';label=S.lang==='bn'?'শুভ সকাল':'Good morning'}
+else if(h<sun.set-1){g='linear-gradient(135deg,#4a0a18,#7a1226 55%,#a51c3a)';label=h<12?(S.lang==='bn'?'শুভ সকাল':'Good morning'):(S.lang==='bn'?'শুভ দুপুর':'Good afternoon')}
+else{g='linear-gradient(135deg,#4a0a18,#8a1a30 55%,#d4653a)';label=S.lang==='bn'?'শুভ বিকাল':'Good evening'}
+$('hero').style.background=g;$('garden').style.background=g;$('greet').textContent=label+' · '+(S.lang==='bn'?'লাইভ':'Live')}
+function tick(){const d=new Date();let h=d.getHours(),m=String(d.getMinutes()).padStart(2,'0'),s=String(d.getSeconds()).padStart(2,'0');
+$('clock').textContent=num((h%12||12))+':'+num(m)+':'+num(s);sky()}
+setInterval(tick,1000);
+const WCODE={0:'পরিষ্কার আকাশ',1:'প্রায় পরিষ্কার',2:'আংশিক মেঘলা',3:'মেঘলা',45:'কুয়াশা',48:'কুয়াশা',51:'হালকা বৃষ্টি',53:'বৃষ্টি',55:'বৃষ্টি',61:'বৃষ্টি',63:'বৃষ্টি',65:'ভারী বৃষ্টি',80:'বৃষ্টির ঝাপটা',81:'বৃষ্টি',82:'ভারী বৃষ্টি',95:'বজ্রবৃষ্টি',96:'বজ্রবৃষ্টি',99:'বজ্রবৃষ্টি'};
+async function weather(lat,lon,name){try{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto&forecast_days=7`);const d=await r.json();
+const c=d.current;$('temp').textContent=num(Math.round(c.temperature_2m))+'°';$('cond').textContent=WCODE[c.weather_code]||'';
+$('stFeel').textContent=num(Math.round(c.apparent_temperature))+'°';$('stHum').textContent=num(c.relative_humidity_2m)+'%';$('stWind').textContent=num(Math.round(c.wind_speed_10m))+' km/h';
+const sr=d.daily.sunrise[0].slice(11,16),ss=d.daily.sunset[0].slice(11,16);$('stSun').textContent=num(sr)+'–'+num(ss);
+sun={rise:+sr.slice(0,2)+ +sr.slice(3)/60,set:+ss.slice(0,2)+ +ss.slice(3)/60};
+$('place').textContent='📍 '+name+' · '+d.timezone;
+$('forecast').textContent=d.daily.time.map((t,i)=>num(t.slice(8))+'/'+num(t.slice(5,7))+' '+num(Math.round(d.daily.temperature_2m_min[i]))+'–'+num(Math.round(d.daily.temperature_2m_max[i]))+'°').join(' · ');
+S.loc={lat,lon,name};save();sky()}catch(e){$('place').textContent='আবহাওয়া আসেনি, আবার চেষ্টা করো'}}
+$('locBtn').onclick=()=>{if(!navigator.geolocation)return;$('place').textContent='লোকেশন খুঁজছি…';
+navigator.geolocation.getCurrentPosition(async p=>{const{latitude:lat,longitude:lon}=p.coords;let name='আমার জায়গা';
+try{const r=await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=bn`);const d=await r.json();name=d.city||d.locality||name}catch(e){}
+weather(lat,lon,name)},()=>{$('place').textContent='পারমিশন পাইনি — শহরের নাম লিখো'})};
+$('city').onkeydown=async e=>{if(e.key!=='Enter'||!e.target.value.trim())return;
+const r=await fetch('https://geocoding-api.open-meteo.com/v1/search?name='+encodeURIComponent(e.target.value)+'&count=1&language=bn');const d=await r.json();
+if(d.results&&d.results[0])weather(d.results[0].latitude,d.results[0].longitude,d.results[0].name);else $('place').textContent='শহর পাইনি'};
+function renderAll(){
+$('glasses').innerHTML=Array.from({length:8},(_,i)=>`<div class="glass ${i<S.water?'full':''}" data-i="${i}"><i></i></div>`).join('');
+document.querySelectorAll('.glass').forEach(g=>g.onclick=()=>{S.water=+g.dataset.i+1;save();renderAll()});
+$('waterN').textContent=num(S.water)+'/'+num(8);
+$('sleepVal').textContent=num(S.sleep);
+const moods=['দারুণ','ভালো','ঠিকঠাক','ক্লান্ত','খারাপ'];
+$('moods').innerHTML=moods.map(m=>`<button class="chip bn ${S.mood===m?'on':''}" data-m="${m}">${m}</button>`).join('');
+document.querySelectorAll('#moods .chip').forEach(c=>c.onclick=()=>{S.mood=c.dataset.m;save();renderAll()});
+$('tasks').innerHTML=S.tasks.map((t,i)=>`<div class="item"><label class="bn ${t.done?'done':''}"><input type="checkbox" data-i="${i}" ${t.done?'checked':''} style="width:auto"> ${esc(t.t)}</label><button class="del" data-d="${i}">×</button></div>`).join('')||'<div class="muted bn">কাজ নেই — একটা যোগ করো</div>';
+document.querySelectorAll('#tasks input').forEach(c=>c.onchange=()=>{S.tasks[c.dataset.i].done=c.checked;save();renderAll()});
+document.querySelectorAll('#tasks .del').forEach(c=>c.onclick=()=>{S.tasks.splice(c.dataset.d,1);save();renderAll()});
+$('focus').value=S.focus;$('journal').value=S.journal;
+const stages=['🌰','🌱','🌿','🪴','🌸'];
+$('garden').innerHTML=S.habits.map((h,i)=>`<div class="plant" style="left:${8+i*(84/Math.max(S.habits.length,1))}%">${stages[Math.min(h.days.length,4)]}<small class="bn">${esc(h.t)}</small></div>`).join('')||'<div class="plant" style="left:45%">🌰<small class="bn">বীজ বোনো</small></div>';
+$('habits').innerHTML=S.habits.map((h,i)=>`<div class="item"><span class="bn">${esc(h.t)} <span class="muted">· ${num(h.days.length)} দিন</span></span><span><button class="ghost bn" data-h="${i}">আজকেরটা দাও</button> <button class="del" data-hd="${i}">×</button></span></div>`).join('');
+document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{const today=new Date().toDateString(),h=S.habits[b.dataset.h];if(!h.days.includes(today))h.days.push(today);save();renderAll()});
+document.querySelectorAll('[data-hd]').forEach(b=>b.onclick=()=>{S.habits.splice(b.dataset.hd,1);save();renderAll()});
+let mi=0,mo=0;S.money.forEach(m=>m.amt>0?mi+=m.amt:mo-=m.amt);
+$('mIn').textContent='৳'+num(mi);$('mOut').textContent='৳'+num(mo);$('mBal').textContent='৳'+num(mi-mo);
+$('mBar').style.width=(mi?Math.min(100,mo/mi*100):0)+'%';
+$('moneyList').innerHTML=S.money.slice().reverse().map((m,i)=>`<div class="item"><span class="bn">${esc(m.t)}</span><b style="color:${m.amt>0?'#1a7a3a':'#a51c3a'}">${m.amt>0?'+':'−'}৳${num(Math.abs(m.amt))}</b></div>`).join('');
+$('goals').innerHTML=S.goals.map((g,i)=>`<div style="padding:9px 0;border-bottom:1px solid rgba(122,18,38,.08)"><div class="item" style="border:0;padding:0"><span class="bn">${esc(g.t)}</span><span><b>${num(g.p)}%</b> <button class="del" data-gd="${i}">×</button></span></div><input type="range" min="0" max="100" value="${g.p}" data-g="${i}"></div>`).join('')||'<div class="muted bn">লক্ষ্য নেই</div>';
+document.querySelectorAll('[data-g]').forEach(r=>r.oninput=()=>{S.goals[r.dataset.g].p=+r.value;save();renderAll()});
+document.querySelectorAll('[data-gd]').forEach(b=>b.onclick=()=>{S.goals.splice(b.dataset.gd,1);save();renderAll()});
+$('notes').innerHTML=S.notes.map((n,i)=>`<div class="item"><span class="bn">${esc(n)}</span><button class="del" data-nd="${i}">×</button></div>`).join('');
+document.querySelectorAll('[data-nd]').forEach(b=>b.onclick=()=>{S.notes.splice(b.dataset.nd,1);save();renderAll()});
+renderCal()}
+$('sleepMinus').onclick=()=>{S.sleep=Math.max(0,S.sleep-.5);save();renderAll()};
+$('sleepPlus').onclick=()=>{S.sleep=Math.min(14,S.sleep+.5);save();renderAll()};
+$('taskAdd').onclick=()=>{const v=$('taskIn').value.trim();if(v){S.tasks.push({t:v,done:false});$('taskIn').value='';save();renderAll()}};
+$('focus').oninput=e=>{S.focus=e.target.value;save()};
+$('journal').oninput=e=>{S.journal=e.target.value;save()};
+const presets=['ভোরে ওঠা','ব্যায়াম','ইংরেজি প্র্যাকটিস','কোডিং','ধ্যান','বই পড়া'];
+$('habitChips').innerHTML=presets.map(p=>`<button class="chip bn">+ ${p}</button>`).join('');
+document.querySelectorAll('#habitChips .chip').forEach((c,i)=>c.onclick=()=>addHabit(presets[i]));
+function addHabit(t){if(t&&!S.habits.some(h=>h.t===t)){S.habits.push({t,days:[]});save();renderAll()}}
+$('habitAdd').onclick=()=>{addHabit($('habitIn').value.trim());$('habitIn').value=''};
+function addMoney(sign){const v=parseFloat($('mAmt').value),t=$('mName').value.trim()||'—';if(v>0){S.money.push({t,amt:sign*v});$('mAmt').value='';$('mName').value='';save();renderAll()}}
+$('mAddIn').onclick=()=>addMoney(1);$('mAddOut').onclick=()=>addMoney(-1);
+$('goalAdd').onclick=()=>{const v=$('goalIn').value.trim();if(v){S.goals.push({t:v,p:0});$('goalIn').value='';save();renderAll()}};
+$('noteAdd').onclick=()=>{const v=$('noteIn').value.trim();if(v){S.notes.push(v);$('noteIn').value='';save();renderAll()}};
+const MONTHS=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
+let calM=new Date().getMonth();
+$('calMonth').innerHTML=MONTHS.map((m,i)=>`<option value="${i}">${m} ২০২৭</option>`).join('');
+$('calMonth').onchange=e=>{calM=+e.target.value;renderCal()};
+$('calPrev').onclick=()=>{calM=(calM+11)%12;renderCal()};$('calNext').onclick=()=>{calM=(calM+1)%12;renderCal()};
+function renderCal(){$('calMonth').value=calM;$('calTitle').textContent=MONTHS[calM]+' ২০২৭';
+const first=new Date(2027,calM,1).getDay(),days=new Date(2027,calM+1,0).getDate(),now=new Date();
+let h=['রবি','সোম','মঙ্গল','বুধ','বৃহঃ','শুক্র','শনি'].map(d=>`<div class="hd bn">${d}</div>`).join('');
+for(let i=0;i<first;i++)h+='<div class="blank"></div>';
+for(let d=1;d<=days;d++){const today=now.getFullYear()===2027&&now.getMonth()===calM&&now.getDate()===d;h+=`<div class="${today?'today':''}">${num(d)}</div>`}
+$('cal').innerHTML=h;
+$('yearGrid').innerHTML=MONTHS.map((m,i)=>`<div class="bn" data-m="${i}" style="cursor:pointer;${i===calM?'background:#7a1226;color:#fff;font-weight:700':''}">${m}</div>`).join('');
+document.querySelectorAll('#yearGrid div').forEach(d=>d.onclick=()=>{calM=+d.dataset.m;renderCal()})}
+renderNav();setLang(S.lang);
+if(S.loc)weather(S.loc.lat,S.loc.lon,S.loc.name);
+</script></body></html>
