@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="google-site-verification" content="iNTjpr7WxtNAhTLItxMjAucLTww0kFLBZwzossea67o" />
 <meta name="google-site-verification" content="gTVIcyB8D4jFLIxLi5GxGFqH60h_5MpN3YlEgSCWR74" />
-<meta name="description" content="Asmit Sarkar (asmitsr) is an aspiring web and Android developer from Chattogram, Bangladesh. Builder of DoremanAI, SUST OR DIE, Password Leak Checker and Expense Splitter." />
+<meta name="description" content="Asmit Sarkar (asmitsr) is an aspiring web and Android developer from Chattogram, Bangladesh. Builder of DoremanAI, IDM, AnonChat and Board Rank." />
 <meta property="og:title" content="Asmit Sarkar (asmitsr) — Web & Android Developer" />
 <meta property="og:description" content="Aspiring web and Android developer from Chattogram, Bangladesh. Kotlin, Jetpack Compose, Python, Flask and Next.js — built and shipped live." />
 <meta property="og:type" content="profile" />
@@ -712,8 +712,8 @@
   }
 
   /* code snippets */
-  .code-stack{display:grid;gap:14px;margin:24px 0 6px}
-  .code-card{border:1px solid var(--line);border-radius:12px;background:var(--code-bg);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.35),0 4px 10px rgba(0,0,0,.25),0 22px 44px rgba(0,0,0,.34)}
+  .code-stack{display:grid;gap:14px;margin:24px 0 6px;grid-auto-rows:1fr;align-items:stretch}
+  .code-card{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:12px;background:var(--code-bg);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.35),0 4px 10px rgba(0,0,0,.25),0 22px 44px rgba(0,0,0,.34)}
   .code-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:9px 13px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
   .code-head i{width:10px;height:10px;border-radius:50%;display:block;flex:none}
   .code-head i:nth-child(1){background:#ff5f57}.code-head i:nth-child(2){background:#febc2e}.code-head i:nth-child(3){background:#28c840}
@@ -722,7 +722,7 @@
   pre.code{
     margin:0;padding:14px 16px;overflow-x:auto;white-space:pre;
     font-family:var(--font-mono);font-size:13px;line-height:1.75;color:#E8E4DA;
-  }
+  ;flex:1}
   .tk-k{color:#D9A45B}
   .tk-s{color:#A9BD8A}
   .tk-f{color:#D8C491}
@@ -1425,7 +1425,7 @@
         <div class="hero-stats bd" aria-label="Quick facts">
           <div class="stat"><b>20</b><span>Public repos</span></div>
           <div class="stat"><b>16</b><span>Live web apps</span></div>
-          <div class="stat"><b>15</b><span>Featured projects</span></div>
+          <div class="stat"><b>8</b><span>Featured projects</span></div>
           <div class="stat"><b>2</b><span>Platforms · Android &amp; Web</span></div>
         </div>
       </div>
@@ -1449,7 +1449,7 @@
       <div class="about-grid">
         <div class="about-copy reveal">
           <p>I’m <strong>Asmit Sarkar</strong>, an aspiring full-stack and Android developer from <strong>Chattogram, Bangladesh</strong>. I finished my HSC in Science in 2026 from <strong>Sir Ashutosh Government College</strong>, and I’m currently focused on learning programming and coding, with a growing interest in cyber security.</p>
-          <p>On the Android side I build with <strong>Kotlin and Jetpack Compose</strong> — including DoremanAI, a voice-controlled personal assistant, IDM, an AI coding workspace for Android, plus OpenGuard, an open-source tracker for my own phones. On the web I work with <strong>Python + Flask</strong> and <strong>Next.js</strong>: Board Rank, BideshJatra, Promo Shot, AccessLens, StudyCircle, NetSetu and Data Burner are all live, alongside my Password Leak Checker and Expense Splitter.</p>
+          <p>On the Android side I build with <strong>Kotlin and Jetpack Compose</strong> — including DoremanAI, a voice-controlled personal assistant, IDM, an AI coding workspace for Android, plus OpenGuard, an open-source tracker for my own phones. On the web I work with <strong>Python + Flask</strong> and <strong>Next.js</strong>: Board Rank, AnonChat and Skill DNA are live on the web, and Chattogram Puja is in progress.</p>
           <p>My rule is simple: don’t just learn it — build it, ship it, and let people use it.</p>
           <div class="about-stats" aria-label="At a glance">
             <div class="astat"><b>11</b><span>Certificates earned</span></div>
@@ -1473,7 +1473,7 @@
             </div>
             <div class="code-card reveal">
               <div class="code-head"><i></i><i></i><i></i><span>app.py</span><em>Python · Flask</em></div>
-              <pre class="code"><code><span class="tk-c"># Password Leak Checker — check endpoint</span>
+              <pre class="code"><code><span class="tk-c"># Asmit MCP Server — URL check tool</span>
 <span class="tk-t">@app.route</span>(<span class="tk-s">"/api/check"</span>, methods=[<span class="tk-s">"POST"</span>])
 <span class="tk-k">def</span> <span class="tk-f">check_password</span>():
     pw = request.json.get(<span class="tk-s">"password"</span>)
@@ -1493,7 +1493,7 @@
           </ul>
           <div class="who-is">
             <h3>Who is Asmit Sarkar?</h3>
-            <p>Asmit Sarkar (asmitsr) is an aspiring web and Android developer from Chattogram, Bangladesh. He finished his HSC in Science in 2026 from Sir Ashutosh Government College, Chattogram, and builds real projects instead of only learning theory: DoremanAI, a voice-controlled Android personal assistant; SUST OR DIE, a study-planner app; Password Leak Checker and Expense Splitter, both live on the web; plus IELTS Pathway, Skill DNA, the Asmit MCP Server, AnonChat, an ephemeral end-to-end-encrypted chat and calls app, Board Rank, Shobdo, Chattogram Puja, OpenGuard, the IELTS 60-Day App, IDM (an AI coding workspace for Android) and TeamForge. On Android he works with Kotlin and Jetpack Compose. On the web he works with Python, Flask, Next.js and TypeScript. His work is public on GitHub as asmitsr, and his portfolio is at asmitsr.vercel.app.</p>
+            <p>Asmit Sarkar (asmitsr) is an aspiring web and Android developer from Chattogram, Bangladesh. He finished his HSC in Science in 2026 from Sir Ashutosh Government College, Chattogram, and builds real projects instead of only learning theory: DoremanAI, a voice-controlled Android personal assistant; Skill DNA; the Asmit MCP Server; AnonChat, an ephemeral end-to-end-encrypted chat and calls app; Board Rank; Chattogram Puja; OpenGuard; and IDM (an AI coding workspace for Android). On Android he works with Kotlin and Jetpack Compose. On the web he works with Python, Flask, Next.js and TypeScript. His work is public on GitHub as asmitsr, and his portfolio is at asmitsr.vercel.app.</p>
             <p class="who-links">
               <span class="wl"><span class="wl-k">GITHUB</span><a href="https://github.com/asmitsr" target="_blank" rel="noopener">github.com/asmitsr</a></span>
               <span class="wl"><span class="wl-k">PORTFOLIO</span><a href="https://asmitsr.vercel.app/" target="_blank" rel="noopener">asmitsr.vercel.app</a></span>
@@ -1526,7 +1526,7 @@
             <div class="skill-top"><span class="skill-name">Jetpack Compose</span><span class="lvl core">CORE</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
             <p>Declarative UI for every Android app I ship.</p>
-            <p class="used">USED IN — <b>DoremanAI</b> · <b>SUST OR DIE</b> · <b>OpenGuard</b></p>
+            <p class="used">USED IN — <b>DoremanAI</b> · <b>IDM</b> · <b>OpenGuard</b></p>
           </div>
         </div>
         <div class="skill-group reveal">
@@ -1536,24 +1536,24 @@
             <div class="skill-top"><span class="skill-name">HTML / CSS / JavaScript</span><span class="lvl core">CORE</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
             <p>The base layer under everything web I make.</p>
-            <p class="used">USED IN — <b>all web projects</b>: Password Leak Checker · Expense Splitter · IELTS Pathway · Skill DNA</p>
+            <p class="used">USED IN — <b>Skill DNA</b> · <b>Board Rank</b> · <b>AnonChat</b></p>
           </div>
           <div class="skill">
             <div class="skill-top"><span class="skill-name">Next.js</span><span class="lvl strong">STRONG</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
-            <p>IELTS Pathway is built and deployed with it.</p>
+            <p>Chattogram Puja is built with it.</p>
           </div>
           <div class="skill">
             <div class="skill-top"><span class="skill-name">React</span><span class="lvl strong">STRONG</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
             <p>Component-driven UI inside my Next.js work.</p>
-            <p class="used">USED IN — <b>IELTS Pathway</b> · <b>IELTS 60-Day App</b></p>
+            <p class="used">USED IN — <b>Chattogram Puja</b></p>
           </div>
           <div class="skill">
             <div class="skill-top"><span class="skill-name">TypeScript</span><span class="lvl strong">STRONG</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
             <p>Typed code for my Next.js projects.</p>
-            <p class="used">USED IN — <b>IELTS Pathway</b> · <b>IELTS 60-Day App</b></p>
+            <p class="used">USED IN — <b>Chattogram Puja</b></p>
           </div>
           <div class="skill">
             <div class="skill-top"><span class="skill-name">Tailwind CSS</span><span class="lvl strong">STRONG</span></div>
@@ -1567,8 +1567,8 @@
           <div class="skill">
             <div class="skill-top"><span class="skill-name">Python + Flask</span><span class="lvl core">CORE</span></div>
             <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-            <p>Backend of Password Leak Checker and Expense Splitter — two of my eight live web apps.</p>
-            <p class="used">USED IN — <b>Password Leak Checker</b> · <b>Expense Splitter</b></p>
+            <p>Backend and tooling work, including the Asmit MCP Server.</p>
+            <p class="used">USED IN — <b>Asmit MCP Server</b></p>
           </div>
           <div class="skill">
             <div class="skill-top"><span class="skill-name">Git / GitHub</span><span class="lvl strong">STRONG</span></div>
@@ -1578,18 +1578,6 @@
           </div>
         </div>
       </div>
-      <div class="code-card reveal" style="margin-top:16px">
-        <div class="code-head"><i></i><i></i><i></i><span>split.py</span><em>Python · Expense Splitter</em></div>
-        <pre class="code"><code><span class="tk-c"># settle up a group in as few transfers as possible</span>
-<span class="tk-k">def</span> <span class="tk-f">settle_up</span>(balances):
-    <span class="tk-c"># balances: {member: net} — positive means "is owed money"</span>
-    owes = <span class="tk-f">sorted</span>((m <span class="tk-k">for</span> m <span class="tk-k">in</span> balances <span class="tk-k">if</span> balances[m] &lt; <span class="tk-n">0</span>),
-                  key=<span class="tk-k">lambda</span> m: balances[m])
-    owed = <span class="tk-f">sorted</span>((m <span class="tk-k">for</span> m <span class="tk-k">in</span> balances <span class="tk-k">if</span> balances[m] &gt; <span class="tk-n">0</span>),
-                  key=<span class="tk-k">lambda</span> m: -balances[m])
-    <span class="tk-k">return</span> <span class="tk-f">match_transfers</span>(owes, owed)  <span class="tk-c"># e.g. B -&gt; A 300, C -&gt; A 300</span></code></pre>
-      </div>
-    </div>
   </section>
 
   <!-- ================= PROJECTS ================= -->
@@ -1610,51 +1598,8 @@
       </div>
       <div class="proj-grid">
 
-        <article class="proj reveal tilt featured">
-          <div class="proj-top"><span class="proj-num">01</span><h3>Password Leak Checker</h3><span class="proj-flag">Featured</span><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
-          <p>Checks whether a password or email has appeared in known data breaches, and rates password strength — the lookup never stores what you type.</p>
-          <p class="note verified">✓ Privacy by design — nothing you type into this checker is ever stored.</p>
-          <div class="tags"><span>Python</span><span>Flask</span><span>Breach APIs</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>People reuse the same password everywhere and have no quick way to tell whether it has already leaked in a breach.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>A Flask backend that queries breach data through external APIs and rates password strength — nothing typed into the checker is ever stored.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Live and public on Vercel — anyone can run a check right now from the Open Website button below.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>Python + Flask — the job is one focused lookup: take a check, ask the breach data, send the answer back. A small Flask backend does exactly that, with nothing extra in the way.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>The checker asks for the most sensitive thing a person can type, so it had to be useful without keeping any of it. The fix is in the design, not in a setting: nothing typed into the checker is ever stored — the check runs, the answer comes back, and nothing is written down.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>Storing nothing means there is no history to go back to — every check stands on its own. That is the deliberate price of the privacy design: privacy first, convenience second.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://password-leak-checker.vercel.app/" target="_blank" rel="noopener">Open Website →</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt featured">
-          <div class="proj-top"><span class="proj-num">02</span><h3>Expense Splitter</h3><span class="proj-flag">Featured</span><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
-          <p>Splits group expenses fairly: create a group, add members and shared costs, and see exactly who owes whom — with 50 currencies to choose from, picked per group.</p>
-          <p class="note verified">✓ Verified test — a 900 expense split three ways settles as exactly two transfers of 300.</p>
-          <div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span><span>Chart.js</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>Group trips and shared flats end in messy who-owes-whom maths that nobody wants to work out by hand.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>Flask + SQLite behind it: groups, members and shared expenses, a settle-up algorithm that minimises the number of transfers, and a currency picked per group at creation from 50 Asian currencies.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Live on Vercel and verified end-to-end: a 900 expense split three ways settles as exactly two transfers of 300.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>Python + Flask with SQLite — groups, members and expenses are structured records, and the balances are worked out on the server, so a lightweight database behind Flask covers the whole job.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>The settle-up algorithm: a group's balances can tangle into many possible payments, and the goal is to clear them all in as few transfers as possible. It sorts who owes against who is owed and matches them off until every balance reaches zero — the split.py snippet in the Skills section above shows the shape of it, and the verified test in the Outcome row above is it working.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>Minimising transfers means the settlements don't mirror who originally spent what — someone may end up paying a person they never borrowed from directly. The choice was fewer, cleaner settlements over a payment trail that follows every single expense.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://expense-splitter-lovat-iota.vercel.app/" target="_blank" rel="noopener">Open Website →</a>
-            <a href="https://github.com/asmitsr/expense-splitter" target="_blank" rel="noopener">Source Code ↗</a>
-          </div>
-        </article>
-
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">03</span><h3>DoremanAI</h3><span class="proj-kind is-apk"><i class="dot"></i>ANDROID · SIGNED RELEASE</span></div>
+          <div class="proj-top"><span class="proj-num">01</span><h3>DoremanAI</h3><span class="proj-kind is-apk"><i class="dot"></i>ANDROID · SIGNED RELEASE</span></div>
           <p>A Siri-style, voice-controlled personal assistant for Android — talk to it and it acts: calls, messages, answers and everyday tasks, powered by AI gateways.</p>
           <p class="note">Current build is a signed release build.</p>
           <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Voice</span><span>AI</span></div>
@@ -1676,48 +1621,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">04</span><h3>SUST OR DIE</h3><span class="proj-kind is-apk"><i class="dot"></i>ANDROID · SIGNED RELEASE</span></div>
-          <p>My personal study-planner app: a 60-day study plan with syllabus tracking, Focus Mode, custom alarms and deadline countdowns.</p>
-          <p class="note">Public signed-release APK download — the source code stays private.</p>
-          <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Study planner</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>My own study routine needed one place for the plan, the syllabus and the deadlines — scattered notes were not working.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>Kotlin + Jetpack Compose: a 60-day study plan with syllabus tracking, Focus Mode, custom alarms, deadline countdowns and an offline routine tab.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Shared as a public signed-release APK download (7.93 MB) — the app is public, the source code stays private.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>Kotlin + Jetpack Compose, native Android — this is a personal app that lives on my phone all day, with custom alarms and an offline routine tab, so native is the natural fit.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>Fitting a whole study routine into one place without it scattering again: the 60-day plan, syllabus tracking, Focus Mode, custom alarms and deadline countdowns all had to work together as one app built around my own routine.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>It is built for one person's routine — mine — so it fits my plan exactly instead of trying to fit everyone. It is shared as a public signed-release APK download, and the source code stays private.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://raw.githubusercontent.com/asmitsr/showcase/main/sust-or-die.apk" target="_blank" rel="noopener">Download APK ↓</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">05</span><h3>IELTS Pathway</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
-          <p>A 60-day IELTS preparation planner aimed at Band 7 — 10 hours a day with spaced revision built in, in both Bengali and English, with dark and light themes.</p>
-          <div class="tags"><span>Next.js</span><span>TypeScript</span><span>BN / EN</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>IELTS prep is usually a pile of disconnected resources — no day-by-day path that also schedules the revision.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>Next.js + TypeScript: a 60-day, 10-hour-a-day plan targeting Band 7 with spaced revision built in, in Bengali and English, with dark and light themes.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Live and public on Vercel — the full 60-day plan is open to anyone from the Open Website button below.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>Next.js + TypeScript — the plan is 60 days of structured content in two languages; TypeScript keeps that plan data typed and consistent, and Next.js serves it as a web app anyone can open.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>A day-by-day path alone isn't enough — revision has to be scheduled too, or it never happens. Spaced revision is built into the 60-day plan itself rather than bolted on, and the whole plan runs in both Bengali and English.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>One fixed path — 60 days, 10 hours a day, aimed at Band 7. The structure that makes the plan followable also makes it demanding, and one size has to fit everyone who follows it.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://ielts-pathway-fccu.vercel.app/" target="_blank" rel="noopener">Open Website →</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">06</span><h3>Skill DNA</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
+          <div class="proj-top"><span class="proj-num">02</span><h3>Skill DNA</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
           <p>A GitHub skill analyzer that turns a public GitHub profile into clear skill proof a recruiter can read — what you’ve actually built, not just what you claim.</p>
           <div class="tags"><span>GitHub API</span><span>Web</span><span>Analyzer</span></div>
           <details class="case">
@@ -1737,7 +1641,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">07</span><h3>Asmit MCP Server</h3><span class="proj-kind"><i class="dot"></i>PYTHON · OPEN SOURCE</span></div>
+          <div class="proj-top"><span class="proj-num">03</span><h3>Asmit MCP Server</h3><span class="proj-kind"><i class="dot"></i>PYTHON · OPEN SOURCE</span></div>
           <p>A public Python MCP server that gives AI tools a URL-checking tool — with SSRF protection built in, so a fetch can't be redirected onto an internal address.</p>
           <p class="note verified">✓ Version 0.1.0 — main branch CI green: 28 unit tests pass, ruff clean.</p>
           <div class="tags"><span>Python</span><span>MCP</span><span>SSRF protection</span></div>
@@ -1758,7 +1662,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">08</span><h3>AnonChat</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
+          <div class="proj-top"><span class="proj-num">04</span><h3>AnonChat</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
           <p>Ephemeral anonymous chat and calls with no accounts and no history: open the link, pick any name and an 8-character code, and you're in a room. Leave, and the chat is deleted forever — nothing is ever stored on the server.</p>
           <p class="note">Live on Cloudflare — end-to-end encrypted chat, audio/video and group calls, voice messages and file sending. The source code is private; the live app below is the real thing.</p>
           <div class="tags"><span>JavaScript</span><span>Cloudflare Workers</span><span>Durable Objects</span><span>WebRTC</span><span>AES-GCM</span><span>PWA</span></div>
@@ -1779,7 +1683,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">09</span><h3>Board Rank</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
+          <div class="proj-top"><span class="proj-num">05</span><h3>Board Rank</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
           <p>HSC 2026 Chattogram Board results with full merit ranks: Science 21,436, Commerce 24,477 and Arts 31,890 students — searchable by name, roll or institute, in Bengali and English.</p>
           <p class="note verified">✓ Rank 1 — Tamzeed Tahseen Reza, 1222 marks · 2,107 students scored GPA 5.00 · 213 institutes.</p>
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Single file</span></div>
@@ -1800,29 +1704,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">10</span><h3>Shobdo</h3><span class="proj-kind"><i class="dot"></i>WEB · HACKATHON</span></div>
-          <p>An accessibility reader for people who see less well or struggle to read: paste Bengali or English text and it reads aloud with word-by-word highlighting, large text and high-contrast themes — everything on-device, in a single 24 KB file.</p>
-          <p class="note">Submitted to the Ctrl+V Hackathon on 10 Nov 2026. The hosted demo link currently opens a Vercel sign-in page, so the demo video below shows it working.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web Speech API</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>Reading long text is hard for people with low vision or reading difficulties, and Bengali text-to-speech support is especially thin.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>A single 24 KB HTML file on the Web Speech API: read-aloud in Bengali (bn-BD) and English (en-US), word-by-word highlighting as it speaks, and speed, font-size and theme controls — all processing stays on the device.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Submitted to the Ctrl+V Hackathon on 10 Nov 2026, with a public demo video — watch it from the button below.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>The browser's built-in Web Speech API — Bengali and English voices already live in the browser, so the whole reader fits in one small file with no server and no API key.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>Word-by-word highlighting in two languages: the spoken word has to light up in Bengali (bn-BD) and English (en-US) alike, alongside speed, font and theme controls, with everything running on-device.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>Build note: because everything runs on-device in the browser, the voices available are the ones the visitor's own browser and device provide — in exchange, the file stays tiny and nothing ever leaves the device.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://www.youtube.com/watch?v=4x_nwx1m2GU" target="_blank" rel="noopener">Watch Demo Video →</a>
-            <a href="https://github.com/asmitsr/shobdo" target="_blank" rel="noopener">Source Code ↗</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">11</span><h3>Chattogram Puja</h3><span class="proj-kind"><i class="dot"></i>WEB · IN PROGRESS</span></div>
+          <div class="proj-top"><span class="proj-num">06</span><h3>Chattogram Puja</h3><span class="proj-kind"><i class="dot"></i>WEB · IN PROGRESS</span></div>
           <p>A Durga Puja mandap and schedule web app for Chattogram, in Bengali: mandaps, a map and the Puja schedule in one place.</p>
           <p class="note">In progress — the hosted deployment still shows a setup-pending notice (the Supabase values are not set yet), so there is no live link yet; the source code below is the current state.</p>
           <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Tailwind CSS</span><span>Leaflet</span></div>
@@ -1843,7 +1725,7 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">12</span><h3>OpenGuard</h3><span class="proj-kind"><i class="dot"></i>ANDROID · OPEN SOURCE</span></div>
+          <div class="proj-top"><span class="proj-num">07</span><h3>OpenGuard</h3><span class="proj-kind"><i class="dot"></i>ANDROID · OPEN SOURCE</span></div>
           <p>Free, open-source device tracking for your own Android phones — one account, many devices, a web dashboard with a live map, and self-hosting with Docker. Tracking runs only on the owner's own devices, with visible consent and a persistent on-device notification.</p>
           <p class="note">Open source under Apache 2.0 — the code is public on GitHub; there is no public hosted demo, because each owner runs their own server.</p>
           <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>TypeScript</span><span>Hono</span><span>PostgreSQL</span></div>
@@ -1864,46 +1746,13 @@
         </article>
 
         <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">13</span><h3>IELTS 60-Day App</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
-          <p>A complete IELTS 60-day study tracker with per-user accounts: the full 60-day plan with tick-offs, weekly Sunday full mocks, 101 curated resources, 148 Makkar cue cards and 12 techniques — in Bengali, with progress saved per user in the cloud.</p>
-          <p class="note">Live on Cloudflare Pages — registration is currently closed, so the plan is open to read but new accounts are paused.</p>
-          <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Cloudflare Pages</span><span>D1</span></div>
-          <details class="case">
-            <summary>Case study — problem, build &amp; outcome</summary>
-            <dl class="case-rows">
-              <div class="case-row"><dt>Problem</dt><dd>My own 60-day IELTS plan lived in scattered notes and links — tick-offs, mock days and resources had no single home that remembered my progress across devices.</dd></div>
-              <div class="case-row"><dt>Built</dt><dd>React 19 + TypeScript + Vite on Cloudflare Pages with Pages Functions and a D1 database: the 60-day plan (23 Nov 2026 – 21 Jan 2027, 6 hours a day, 233 tasks), Sunday full mocks with real exam timing, 101 resource links, 148 cue cards, 12 techniques, and per-user accounts with PBKDF2 password hashing and cookie sessions — tick-offs and block times sync to any device.</dd></div>
-              <div class="case-row"><dt>Outcome</dt><dd>Live and in daily use for my own preparation — open it from the Open Website button below — and submitted to the Build Your First AI App hackathon on Devpost.</dd></div>
-              <div class="case-row"><dt>Why this stack</dt><dd>Cloudflare Pages + D1 keeps the whole app on a free tier with server-side data access — no secrets in the frontend, and the same account shows the same progress on phone and desktop.</dd></div>
-              <div class="case-row"><dt>Hard part</dt><dd>Accounts done properly on a free tier: PBKDF2-HMAC-SHA256 at Cloudflare Workers' 100,000-iteration WebCrypto maximum, unique salts, httpOnly session cookies — and an app that never silently pretends to save when the API is unreachable.</dd></div>
-              <div class="case-row"><dt>Trade-off</dt><dd>Registration is closed for now — the plan stays readable for anyone, but new accounts wait until I open them.</dd></div>
-            </dl>
-          </details>
-          <div class="proj-links">
-            <a class="primary" href="https://ielts-60-day-app.pages.dev" target="_blank" rel="noopener">Open Website →</a>
-            <a href="https://github.com/asmitsr/ielts-60-day-app" target="_blank" rel="noopener">Source Code ↗</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">14</span><h3>IDM</h3><span class="proj-kind"><i class="dot"></i>ANDROID · BETA</span></div>
+          <div class="proj-top"><span class="proj-num">08</span><h3>IDM</h3><span class="proj-kind"><i class="dot"></i>ANDROID · BETA</span></div>
           <p>An AI coding workspace for Android: real AI agents, a Linux terminal, a code editor and a one-tap APK builder — build and ship apps from the phone itself, no laptop needed.</p>
           <p class="note">Open source on GitHub, currently in beta — setup is needed and you bring your own API key.</p>
           <div class="tags"><span>Kotlin</span><span>Android</span><span>AI agents</span><span>Terminal</span><span>APK builder</span></div>
           <div class="proj-links">
             <a class="primary" href="https://github.com/asmitsr/idm/releases/download/latest-apk/IDM-debug.apk" target="_blank" rel="noopener">Download APK ↓</a>
             <a href="https://github.com/asmitsr/idm" target="_blank" rel="noopener">Source Code ↗</a>
-          </div>
-        </article>
-
-        <article class="proj reveal tilt">
-          <div class="proj-top"><span class="proj-num">15</span><h3>TeamForge</h3><span class="proj-kind is-live"><i class="dot"></i>WEB · LIVE</span></div>
-          <p>Race-proof team formation for hackathons: 50 people can click the last seat at the same instant and exactly one gets it — proven by an automated 50-way race test. Teams of 2–4, expiring invite codes, a live teammates board and skill-based suggestions.</p>
-          <p class="note">Built for the Hack4Hack Crew Hiring Challenge 2026 (PS1) — 41 API tests in GitHub Actions.</p>
-          <div class="tags"><span>JavaScript</span><span>Socket.io</span><span>JWT</span><span>Hackathon</span></div>
-          <div class="proj-links">
-            <a class="primary" href="https://teamforge-mu.vercel.app" target="_blank" rel="noopener">Open Website →</a>
-            <a href="https://github.com/asmitsr/teamforge" target="_blank" rel="noopener">Source Code ↗</a>
           </div>
         </article>
 
@@ -1936,9 +1785,9 @@
             <p class="l-sub">LAYER 02 — LOGIC &amp; API</p>
             <h3>Where the work happens</h3>
             <ul>
-              <li>Flask routes &amp; REST-style endpoints</li>
-              <li>External APIs — breach data, AI gateways</li>
-              <li>Business logic: splits, checks, planners</li>
+              <li>APIs, agents and REST-style endpoints</li>
+              <li>External APIs and AI gateways</li>
+              <li>Business logic behind each featured project</li>
             </ul>
           </div>
           <div class="arch-arrow" aria-hidden="true">→</div>
@@ -1946,13 +1795,13 @@
             <p class="l-sub">LAYER 03 — DATA &amp; SHIPPING</p>
             <h3>Where it lives</h3>
             <ul>
-              <li>SQLite for app data (Expense Splitter)</li>
-              <li>Code on GitHub — public repos linked per project; SUST OR DIE's source stays private</li>
+              <li>On-device and cloud data where each project needs it</li>
+              <li>Code on GitHub — public repos linked per project</li>
               <li>Deployed on Vercel for live web apps</li>
             </ul>
           </div>
         </div>
-        <p class="arch-note">Same shape in both Flask-backed live web apps: <b>Password Leak Checker</b> sends a lookup to its Flask backend, which queries breach data and answers — nothing typed is stored. <b>Expense Splitter</b> keeps groups and expenses in SQLite behind Flask, and works out the balances on the server.</p>
+        <p class="arch-note">Android projects ship as APKs from GitHub releases; live web projects deploy to Vercel or Cloudflare, with source linked from each card above.</p>
       </div>
     </div>
   </section>
@@ -2043,7 +1892,7 @@
         </details>
         <details class="faq-item">
           <summary>What does he build?</summary>
-          <p>Android apps with Kotlin and Jetpack Compose, and web apps with Python + Flask and Next.js. His projects include DoremanAI, SUST OR DIE, Password Leak Checker, Expense Splitter, IELTS Pathway, Skill DNA, the Asmit MCP Server, AnonChat, Board Rank, Shobdo, Chattogram Puja, OpenGuard, the IELTS 60-Day App, IDM and TeamForge — see the Projects section above for each one.</p>
+          <p>Android apps with Kotlin and Jetpack Compose, and web apps with Python + Flask and Next.js. His featured projects are DoremanAI, Skill DNA, the Asmit MCP Server, AnonChat, Board Rank, Chattogram Puja, OpenGuard and IDM — see the Projects section above for each one.</p>
         </details>
         <details class="faq-item">
           <summary>Is he open for freelance work or collaboration?</summary>
@@ -2055,25 +1904,7 @@
         </details>
         <details class="faq-item">
           <summary>Can I download his apps?</summary>
-          <p>DoremanAI is available from its <a href="https://github.com/asmitsr/DoremanAI/releases/tag/latest-release-apk" target="_blank" rel="noopener">GitHub releases page</a>. SUST OR DIE — the personal study-planner app he built for his own routine — is also available as a <a href="https://raw.githubusercontent.com/asmitsr/showcase/main/sust-or-die.apk" target="_blank" rel="noopener">public signed-release APK download</a>; only its source code stays private.</p>
-        </details>
-        <details class="faq-item">
-          <summary>What is he learning right now?</summary>
-          <p>He is focused on learning programming and coding, with a growing interest in cyber security — and he learns by building and shipping real projects.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PRIVACY ================= -->
-  <section class="section" id="privacy">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <h2>Privacy</h2>
-        <p>The short version: this site itself collects nothing — visits are measured with Google Analytics.</p>
-      </div>
-      <div class="privacy-card reveal">
-        <p><strong>No storage on this site.</strong> This page stores nothing about you on any server, and nothing you type here is saved. Visits are measured with Google Analytics, which counts pages viewed and may set its own cookies to do that.</p>
+          <p>DoremanAI is available from its <a href="https://github.com/asmitsr/DoremanAI/releases/tag/latest-release-apk" target="_blank" rel="noopener">GitHub releases page</a>. Visits are measured with Google Analytics, which counts pages viewed and may set its own cookies to do that.</p>
         <p><strong>The contact form opens your own email app.</strong> When you use the “Send a Message” form, the page only opens your own email app with the name, email address and message you typed, addressed to Asmit. Nothing is sent from this page itself, and nothing you type into the form is stored here.</p>
         <p><strong>The certificate viewer stores nothing.</strong> Viewing a certificate just shows the certificate image held with this site — it records nothing about you or your visit.</p>
         <p>Questions about privacy? Email <a href="mailto:asmitsr.official@gmail.com">asmitsr.official@gmail.com</a>.</p>
@@ -3107,22 +2938,15 @@
       print("STRONG .. Next.js · React · TypeScript · Tailwind CSS · Git/GitHub");
     },
     projects: function(){
-      print("1. Password Leak Checker — live · Python + Flask");
-      print("2. Expense Splitter — live · Python + Flask · 50 currencies");
-      print("3. DoremanAI — Android voice assistant · Kotlin (signed release APK)");
-      print("4. SUST OR DIE — Android study app · Kotlin (signed-release APK download)");
-      print("5. IELTS Pathway — live · Next.js · BN/EN Band 7 plan");
-      print("6. Skill DNA — GitHub skill analyzer");
-      print("7. Asmit MCP Server — Python MCP server · SSRF protection");
-      print("8. AnonChat — live · ephemeral E2EE chat + calls · Cloudflare");
-      print("9. Board Rank — live · HSC 2026 Chattogram Board ranks");
-      print("10. Shobdo — accessibility reader · Web Speech API · demo video");
-      print("11. Chattogram Puja — in progress · Next.js + Supabase");
-      print("12. OpenGuard — Android device tracking · Kotlin · open source");
-      print("13. IELTS 60-Day App — live · React + TypeScript · Cloudflare");
-      print("14. IDM — AI coding workspace for Android · Kotlin (beta APK)");
-      print("15. TeamForge — live · race-proof hackathon team formation");
-      print("Scroll to the Projects section for links.", "dim");
+       print("1. DoremanAI — Android voice assistant · Kotlin (signed release APK)");
+       print("2. Skill DNA — GitHub skill analyzer");
+       print("3. Asmit MCP Server — Python MCP server · SSRF protection");
+       print("4. AnonChat — live · ephemeral E2EE chat + calls · Cloudflare");
+       print("5. Board Rank — live · HSC 2026 Chattogram Board ranks");
+       print("6. Chattogram Puja — in progress · Next.js + Supabase");
+       print("7. OpenGuard — Android device tracking · Kotlin · open source");
+       print("8. IDM — AI coding workspace for Android · Kotlin (beta APK)");
+       print("Scroll to the Projects section for links.", "dim");
     },
     contact: function(){
       printHTML('Email — <a href="mailto:asmitsr.official@gmail.com">asmitsr.official@gmail.com</a>');
@@ -3328,12 +3152,8 @@
     { k: "OPEN", label: "GitHub — @asmitsr", hint: "github.com", run: function(){ window.open("https://github.com/asmitsr", "_blank", "noopener"); } },
     { k: "OPEN", label: "Email — asmitsr.official@gmail.com", hint: "mailto", run: function(){ window.location.href = "mailto:asmitsr.official@gmail.com"; } },
     { k: "OPEN", label: "WhatsApp — 01859732897", hint: "wa.me", run: function(){ window.open("https://wa.me/8801859732897", "_blank", "noopener"); } },
-    { k: "OPEN", label: "Password Leak Checker — live site", hint: "vercel.app", run: function(){ window.open("https://password-leak-checker.vercel.app", "_blank", "noopener"); } },
-    { k: "OPEN", label: "Expense Splitter — live site", hint: "vercel.app", run: function(){ window.open("https://expense-splitter-lovat-iota.vercel.app", "_blank", "noopener"); } },
-    { k: "OPEN", label: "IELTS Pathway — live site", hint: "vercel.app", run: function(){ window.open("https://ielts-pathway-fccu.vercel.app", "_blank", "noopener"); } },
     { k: "OPEN", label: "AnonChat — live site", hint: "pages.dev", run: function(){ window.open("https://anonchatbd.pages.dev", "_blank", "noopener"); } },
     { k: "OPEN", label: "Board Rank — live site", hint: "vercel.app", run: function(){ window.open("https://ctgresult.vercel.app", "_blank", "noopener"); } },
-    { k: "OPEN", label: "Shobdo — demo video", hint: "youtube.com", run: function(){ window.open("https://www.youtube.com/watch?v=4x_nwx1m2GU", "_blank", "noopener"); } },
     { k: "OPEN", label: "Full Showcase — all projects in one place", hint: "vercel.app", run: function(){ window.open("https://showcase-topaz-seven.vercel.app/", "_blank", "noopener"); } },
     { k: "RUN", label: "Theme: Midnight Navy", hint: "default", run: function(){ setTheme("navy"); } },
     { k: "RUN", label: "Theme: White Mode", hint: "theme", run: function(){ setTheme("white"); } },
