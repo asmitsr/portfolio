@@ -1,0 +1,5 @@
+# Asmit Sarkar (asmitsr)
+> Aspiring web and Android developer from Chattogram, Bangladesh. Builder of DoremanAI, IDM, AnonChat and Board Rank.
+- Portfolio: https://asmitsr.vercel.app/
+- Certificates: https://asmitsr.vercel.app/certificates.html
+- GitHub: https://github.com/asmitsr
