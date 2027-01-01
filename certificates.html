@@ -35,9 +35,9 @@ main{width:100%;max-width:1200px;margin:0 auto;padding:20px 16px 48px;flex:1}
 .toolbar button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;font-family:Inter,sans-serif;font-size:15px;font-weight:600;padding:10px 16px;cursor:pointer;min-height:44px}
 .toolbar button:hover{border-color:var(--accent)}
 .zoom-label{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--text2);min-width:56px;text-align:center}
-.stage{position:relative;border:1px solid var(--line);border-radius:14px;background:var(--bg2);overflow:auto;min-height:320px;max-height:78vh}
+.stage{position:relative;border:1px solid var(--line);border-radius:14px;background:var(--bg2);overflow:auto;max-height:78vh;line-height:0}
 .imgwrap{position:relative;width:max-content;max-width:100%;margin:0 auto}
-.imgwrap img{display:block;height:auto;-webkit-user-drag:none;pointer-events:none}
+.imgwrap img{display:block;width:100%;height:auto;-webkit-user-drag:none;pointer-events:none}
 .watermark{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:.08}
 .wm-text{position:absolute;inset:-50% -100%;transform:rotate(-24deg);font-family:"JetBrains Mono",monospace;font-size:15px;line-height:3.2;color:#fff;white-space:nowrap}
 .shield{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;background:rgba(12,20,36,.94);z-index:5;padding:20px;cursor:pointer}
@@ -54,6 +54,19 @@ body.shielded .imgwrap{filter:blur(18px)}
 .others a:hover{border-color:var(--accent)}
 .list-note{color:var(--text2);line-height:1.7}
 footer{border-top:1px solid var(--line);padding:16px;text-align:center;color:var(--muted);font-size:13px}
+
+@media (max-width:600px){
+  .topbar{flex-wrap:wrap;gap:6px 10px;padding:10px 12px}
+  .topbar .spacer{display:none}
+  .back{font-size:12px}
+  .brand{font-size:18px;letter-spacing:.1em;flex:1;min-width:0}
+  .pill{font-size:10px;padding:4px 8px;margin-left:auto}
+  main{padding:16px 12px 40px}
+  .toolbar{flex-wrap:nowrap;gap:6px;margin:14px 0 10px}
+  .toolbar button{font-size:14px;padding:8px 10px;min-height:40px;white-space:nowrap}
+  .zoom-label{min-width:36px;font-size:12px}
+  .cert-head h1{font-size:clamp(28px,8vw,36px)}
+}
 @media print{ body *{visibility:hidden !important} body::after{content:"Printing is disabled on this page.";visibility:visible;position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#000;background:#fff;font:16px sans-serif} }
 </style>
 <!-- Vercel Web Analytics -->
@@ -133,7 +146,7 @@ if (!CERTS[key]) {
   var scale = 1, fitScale = 1;
   function clamp(v){ return Math.min(4, Math.max(0.2, v)); }
   function render(){ if (!img.naturalWidth) return; img.style.width = Math.round(img.naturalWidth * scale) + "px"; label.textContent = Math.abs(scale - fitScale) < 0.001 ? "Fit" : Math.round(scale * 100) + "%"; }
-  function computeFit(){ if (!img.naturalWidth || !img.naturalHeight) return; var r = stage.getBoundingClientRect(); fitScale = Math.min(r.width / img.naturalWidth, (window.innerHeight * 0.72) / img.naturalHeight, 1); }
+  function computeFit(){ if (!img.naturalWidth || !img.naturalHeight) return; var r = stage.getBoundingClientRect(); fitScale = window.innerWidth <= 600 ? Math.min(stage.clientWidth / img.naturalWidth, 1) : Math.min(stage.clientWidth / img.naturalWidth, (window.innerHeight * 0.72) / img.naturalHeight, 1); }
   function fit(){ if (!img.naturalWidth) return; computeFit(); scale = fitScale; render(); stage.scrollLeft = 0; stage.scrollTop = 0; }
   function set100(){ if (!img.naturalWidth) return; scale = 1; render(); stage.scrollLeft = 0; stage.scrollTop = 0; }
   document.getElementById("zoomIn").onclick = function(){ scale = clamp(scale * 1.4); render(); };
